@@ -1,0 +1,124 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #9B7BC1;
+  --brand-dark: #5B2E91;
+  --brand-white: #FFFFFF;
+  --brand-text: #FFFFFF;
+
+  --site-background: #9B7BC1;
+  --site-text: #FFFFFF;
+  --button-purple: #5B2E91;
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--site-background);
+  color: var(--site-text);
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Global typography */
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6,
+body p,
+body li,
+body label,
+body small,
+body span {
+  color: var(--site-text);
+}
+
+/* Links */
+body a {
+  color: var(--site-text);
+}
+
+/* Form controls */
+body input,
+body textarea,
+body select {
+  background-color: var(--brand-primary);
+  color: var(--brand-white);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+body input::placeholder,
+body textarea::placeholder {
+  color: var(--brand-white);
+  opacity: 0.8;
+}
+
+/* Font utilities */
+.font-gothic {
+  font-family: 'UnifrakturMaguntia', cursive;
+}
+
+/* Brand colour utilities */
+@layer utilities {
+  .bg-brand {
+    background-color: var(--brand-primary);
+  }
+
+  .bg-brand-light {
+    background-color: var(--brand-primary);
+  }
+
+  .bg-brand-secondary {
+    background-color: var(--brand-primary);
+  }
+
+  .text-brand {
+    color: var(--brand-white);
+  }
+
+  .border-brand {
+    border-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+
+/* Blog editor bullet and numbered list alignment */
+.ProseMirror ul,
+.ProseMirror ol {
+  list-style-position: outside !important;
+  padding-left: 1rem !important;
+  margin: 0 !important;
+}
+
+.ProseMirror ul {
+  list-style-type: disc !important;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal !important;
+}
+
+.ProseMirror li {
+  display: list-item !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+
+.ProseMirror li p {
+  margin: 0 !important;
+  padding: 0 !important;
+  text-indent: 0 !important;
+}
+
+/* Blog article content editor background */
+.ProseMirror {
+  background-color: #9B7BC1;
+}
+
